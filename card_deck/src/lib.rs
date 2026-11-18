@@ -1,6 +1,5 @@
-
+use rand::Rng;
 #[derive(Debug, PartialEq, Eq)]
-
 
 pub enum Suit {
     Heart,
@@ -22,7 +21,8 @@ pub enum Rank {
 impl Suit {
     pub fn random() -> Suit {
         
-     let n = rand::random_range(1..=4);
+let mut rng = rand::thread_rng();
+let n = rng.gen_range(1..=4);
                Suit::translate(n) 
     }
 
@@ -40,7 +40,8 @@ impl Suit {
 impl Rank {
     pub fn random() -> Rank {
          
-     let n = rand::random_range(1..=13);
+  let mut rng = rand::thread_rng();
+let n = rng.gen_range(1..=13);
                Rank::translate(n) 
     }
 
