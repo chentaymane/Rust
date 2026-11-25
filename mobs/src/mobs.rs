@@ -44,28 +44,7 @@ impl Mob {
     }
 
     pub fn attack(&mut self, other: &mut Mob) {
-        let mut my_power = 0;
-        let mut other_power = 0;
-
-        for member in self.members.values() {
-            my_power += match member.role {
-                Role::Underboss => 4,
-                Role::Caporegime => 3,
-                Role::Soldier => 2,
-                Role::Associate => 1,
-            };
-        }
-
-        for member in other.members.values() {
-            other_power += match member.role {
-                Role::Underboss => 4,
-                Role::Caporegime => 3,
-                Role::Soldier => 2,
-                Role::Associate => 1,
-            };
-        }
-
-        let (winner, loser) = if my_power > other_power {
+        let (winner, loser) = if self.combat_score() > other.combat_score() {
             (self, other)
         } else {
             (other, self)
@@ -79,9 +58,19 @@ impl Mob {
             winner.wealth += loser.wealth;
             loser.wealth = 0;
 
-            for city in loser.cities.drain() {
-                winner.cities.insert(city);
-            }
+            winner.cities.extend(loser.cities.drain());
         }
+    }
+
+    fn combat_score(&self) -> u64 {
+        self.members
+            .values()
+            .map(|member| match member.role {
+                Role::Underboss => 4,
+                Role::Caporegime => 3,
+                Role::Soldier => 2,
+                Role::Associate => 1,
+            })
+            .sum()
     }
 }
