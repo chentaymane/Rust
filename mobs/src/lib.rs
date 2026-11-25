@@ -1,6 +1,6 @@
-pub mod mobs;
+mod mobs;
 
-pub use crate::mobs::{Boss, Member, Mob, Role};
+pub use crate::mobs::{Boss, Member, Mob, Role, boss, member};
 
 #[cfg(test)]
 mod tests {
