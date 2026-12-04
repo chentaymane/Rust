@@ -1,1 +1,3 @@
-compile_error!(include_str!("../../../tests/generics_test/src/lib.rs"));
+pub fn identity<T>(v: T) -> T {
+	v
+}
