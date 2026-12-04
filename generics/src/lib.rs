@@ -1,0 +1,1 @@
+compile_error!(include_str!("../../../tests/generics_test/src/lib.rs"));
