@@ -1,8 +1,8 @@
-# Piscine Rust
+# Learning Rust
 
-My Rust Piscine exercises are grouped into ten quests. Each quest guide explains what I learned and links to its exercise crates. [Piscine Rust curriculum map](https://01map.tech/?node=Piscine+Rust)
+I use this repository to practice Rust. Each folder focuses on a topic and includes my notes on what I learned while writing the code.
 
-| Quest | What I practiced |
+| Topic | What I practiced |
 | --- | --- |
 | [Variables](variables/README.md) | Types, arithmetic, and control flow |
 | [Memory](memory/README.md) | Ownership, borrowing, and mutation |

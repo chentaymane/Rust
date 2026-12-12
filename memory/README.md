@@ -17,4 +17,4 @@ I learned to read a function signature as an ownership decision. In `borrow`, a 
 - [tic_tac_toe](tic_tac_toe/)
 - [to_url](to_url/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

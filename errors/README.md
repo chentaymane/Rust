@@ -16,4 +16,4 @@ I learned to show failure in a function’s return type. In `cipher`, `Result<()
 - [question_mark](question_mark/)
 - [unwrap_or_expect](unwrap_or_expect/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

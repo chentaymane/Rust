@@ -20,4 +20,4 @@ I practiced breaking an input into cases and deciding what each case should prod
 - [stars](stars/)
 - [talking](talking/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

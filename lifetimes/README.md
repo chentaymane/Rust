@@ -14,4 +14,4 @@ In `delete_prefix`, I learned why the returned slice shares a lifetime with the 
 - [matrix_mult](matrix_mult/)
 - [matrix_ops](matrix_ops/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

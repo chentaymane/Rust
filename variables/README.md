@@ -18,4 +18,4 @@ I practiced choosing numeric types for unit conversions and using integer divisi
 - [temperature_conv](temperature_conv/)
 - [tuples_refs](tuples_refs/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

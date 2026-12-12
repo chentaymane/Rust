@@ -18,4 +18,4 @@ In `adding`, I learned how a returned closure remembers the first number until t
 - [slices_to_map](slices_to_map/)
 - [step_iterator](step_iterator/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

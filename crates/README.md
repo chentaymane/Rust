@@ -13,4 +13,4 @@ I learned to organize code across files in `mobs`, where the boss and member typ
 - [mobs](mobs/)
 - [shopping_mall](shopping_mall/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

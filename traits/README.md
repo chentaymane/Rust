@@ -17,4 +17,4 @@ I learned to describe the operations a generic type must support. In `lalgebra_s
 - [traits](traits/)
 - [vector_operations](vector_operations/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

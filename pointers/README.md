@@ -12,4 +12,4 @@ In `box_recursion`, I learned why a linked list uses `Option<Box<Worker>>`: the 
 - [drop_the_thread](drop_the_thread/)
 - [how_many_references](how_many_references/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)

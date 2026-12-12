@@ -19,4 +19,4 @@ I practiced choosing a collection based on how I needed to look up a value. In `
 - [string_permutation](string_permutation/)
 - [strings](strings/)
 
-[Back to Piscine Rust](../README.md)
+[All Rust learning topics](../README.md)
